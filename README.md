@@ -33,13 +33,18 @@ Cách xử lý:
 
 ## III. Giao diện và khối lệnh
 
-> 📷 **CHÈN ẢNH 1:** Designer của màn hình GiaiToan
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/98616390-f68f-4532-b49e-51a886b00d5b" />
 
-> 📷 **CHÈN ẢNH 2:** Khối lệnh Screen1 (hai nút chuyển màn hình)
+> 📷 **ẢNH 1:** Designer của màn hình GiaiToan
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/fb713bc8-784b-4a8c-a5dc-27bef757c10e" />
 
-> 📷 **CHÈN ẢNH 3:** Khối lệnh GiaiToan (nút Giải và nút Quay lại)
+> 📷 **ẢNH 2:** Khối lệnh Screen1 (hai nút chuyển màn hình)
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/0fa2bf05-7250-46c6-b0e4-6ecd1a002f28" />
 
-> 📷 **CHÈN ẢNH 4:** Khối lệnh ThongTin (nút Quay lại)
+> 📷 **ẢNH 3:** Khối lệnh GiaiToan (nút Giải và nút Quay lại)
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/f93b92b0-d740-4243-9a4e-e00e6a4e19ba" />
+
+> 📷 **ẢNH 4:** Khối lệnh ThongTin (nút Quay lại)
 
 ## IV. Cách làm ra ứng dụng
 
@@ -55,26 +60,33 @@ Muốn mở lại dự án của em: **Projects → Import project (.aia)**.
 ## V. File APK và mã QR dùng làm gì?
 
 APK là bộ cài của ứng dụng trên Android, có thể lưu lại và gửi cho người khác. Mã QR là đường dẫn tải APK đó, quét bằng điện thoại là tải được mà không cần cáp. Mã chỉ dùng được trong thời gian ngắn (khoảng 2 giờ).
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/163ac90d-d557-49df-9756-ab3e46a40bcd" />
 
-> 📷 **CHÈN ẢNH 5:** Cửa sổ Build có mã QR
+> 📷 **ẢNH 5:** Cửa sổ Build có mã QR
 
 ## VI. Cài đặt
 
 **Trên máy ảo:** mở máy ảo Android rồi kéo file APK thả vào cửa sổ máy ảo.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e20fcffa-46b0-4302-881a-3fa793007eb1" />
 
-> 📷 **CHÈN ẢNH 6:** Ứng dụng chạy trên máy ảo
+
+> 📷 **ẢNH 6:** Ứng dụng chạy trên máy ảo
 
 **Trên điện thoại thật:** quét mã QR hoặc chép APK sang máy, mở file, cho phép cài từ nguồn không xác định, rồi bấm Cài đặt.
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/ec3e10ce-293e-484e-a3f8-9b01b8e0b0cc" />
 
-> 📷 **CHÈN ẢNH 7:** Biểu tượng ứng dụng sau khi cài
+> 📷 **ẢNH 7:** Biểu tượng ứng dụng sau khi cài
 
 ## VII. Chạy thử và đánh giá
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/4305118b-acbb-4989-9986-f869352d34c7" />
 
-> 📷 **CHÈN ẢNH 8:** Màn hình chính
+> 📷 **ẢNH 8:** Màn hình chính
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/70d8603c-7d8d-4caf-b90d-edfe7f8b208c" />
 
-> 📷 **CHÈN ẢNH 9:** Giải với a = 2, b = -5 (ảnh bạn đã có)
+> 📷 **ẢNH 9:** Giải với a = 2, b = -5 
+<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/25282421-6390-4a53-b1e2-862a8872bbc4" />
 
-> 📷 **CHÈN ẢNH 10:** Màn hình thông tin tác giả (ảnh bạn đã có)
+> 📷 **ẢNH 10:** Màn hình thông tin tác giả 
 
 | a | b | Mong đợi | Thực tế |
 |---|---|---|---|
@@ -92,6 +104,6 @@ git init
 git add .
 git commit -m "Nop bai MIT App Inventor"
 git branch -M main
-git remote add origin https://github.com/Nguyenxuanhieu-K59KMT-FEE/TEN-REPO.git
+git remote add origin https://github.com/Nguyenxuanhieu-K59KMT-FEE/BT1--PTUD-tren-TBDD
 git push -u origin main
 ```
